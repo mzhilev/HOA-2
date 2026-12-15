@@ -27,21 +27,7 @@ export const LICENSE_LINE =
 export const OFFICE_ADDRESS =
 	"10700 W Higgins Rd, Suite 270, Rosemont, IL 60018";
 
-/**
- * TODO(mike): confirm the public business address.
- * The site keeps 10700 W Higgins Rd, Suite 270, Rosemont.
- * IDFPR lists an Elk Grove Village address of record.
- */
-export const ADDRESS_TODO =
-	"TODO: confirm this is the current business address. The Rosemont office stays until then.";
+export const MASTER_SHEET_LINE =
+	"One sheet with every owner, bill, payment and deadline.";
 
-/**
- * TODO(mike): one sentence on what the Master Sheet contains
- * (for example owners, balances, bills, vendors and key dates).
- */
-export const MASTER_SHEET_TODO =
-	"TODO: one sentence on what the Master Sheet contains.";
-
-/** TODO(mike): price of the Communication add-on. */
-export const COMMUNICATION_PRICE_TODO =
-	"TODO: set the Communication add-on price.";
+export const COMMUNICATION_PRICE = "Ask us on the free call.";

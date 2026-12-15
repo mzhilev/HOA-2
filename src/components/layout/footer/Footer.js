@@ -1,6 +1,5 @@
 import FooterGroups from "@/components/layout/footer/FooterGroups";
 import {
-	ADDRESS_TODO,
 	BOOK_CTA,
 	BOOK_URL,
 	LICENSE_LINE,
@@ -91,10 +90,7 @@ const Footer = () => {
 										<span className="icon">
 											<i className="tji-location"></i>
 										</span>
-										<span>
-											{OFFICE_ADDRESS}
-											<span className="sb-todo">{ADDRESS_TODO}</span>
-										</span>
+										<span>{OFFICE_ADDRESS}</span>
 									</li>
 									<li>
 										<span className="icon">

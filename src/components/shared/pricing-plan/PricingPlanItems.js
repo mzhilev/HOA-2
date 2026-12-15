@@ -1,4 +1,4 @@
-import { BOOK_CTA, BOOK_URL, MASTER_SHEET_TODO } from "@/libs/siteCopy";
+import { BOOK_CTA, BOOK_URL, MASTER_SHEET_LINE } from "@/libs/siteCopy";
 import Link from "next/link";
 
 const tiers = [
@@ -11,10 +11,9 @@ const tiers = [
 	},
 	{
 		name: "We set it up",
-		desc: "We set up and automate your bills, payments and emails, and build your Master Sheet.",
+		desc: `We set up and automate your bills, payments and emails, and build your Master Sheet. ${MASTER_SHEET_LINE}`,
 		price: "$500",
 		period: "one time",
-		todo: MASTER_SHEET_TODO,
 	},
 	{
 		name: "Monthly management",
@@ -34,7 +33,6 @@ const PricingPlanItems = () => {
 							<h3 className="package-name">{tier.name}</h3>
 							<div className="package-desc">
 								<p>{tier.desc}</p>
-								{tier.todo ? <p className="sb-todo">{tier.todo}</p> : null}
 							</div>
 							<div className="package-price">
 								{tier.period ? (

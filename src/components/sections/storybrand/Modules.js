@@ -1,4 +1,4 @@
-import { COMMUNICATION_PRICE_TODO } from "@/libs/siteCopy";
+import { COMMUNICATION_PRICE } from "@/libs/siteCopy";
 import Link from "next/link";
 
 const cards = [
@@ -41,7 +41,7 @@ const Modules = () => {
 					<p>
 						All emails, calls and issue resolution, handled for you.
 					</p>
-					<p className="sb-todo">{COMMUNICATION_PRICE_TODO}</p>
+					<p>{COMMUNICATION_PRICE}</p>
 				</div>
 				<p style={{ marginTop: 16 }}>
 					<Link className="sb-link" href="/how-it-works">

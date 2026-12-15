@@ -1,4 +1,4 @@
-import { ADDRESS_TODO, COVERAGE, OFFICE_ADDRESS } from "@/libs/siteCopy";
+import { COVERAGE, OFFICE_ADDRESS } from "@/libs/siteCopy";
 import Link from "next/link";
 
 const WhereWeWork = () => {
@@ -33,7 +33,6 @@ const WhereWeWork = () => {
 				<p className="sb-lead" style={{ marginTop: 16 }}>
 					Office: {OFFICE_ADDRESS}
 				</p>
-				<p className="sb-todo">{ADDRESS_TODO}</p>
 			</div>
 		</section>
 	);

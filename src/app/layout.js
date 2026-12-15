@@ -112,8 +112,6 @@ const organizationSchema = {
 		latitude: 41.9797,
 		longitude: -87.8619,
 	},
-	// TODO(mike): confirm the public business address. Rosemont is kept.
-	// IDFPR lists Elk Grove Village as the address of record.
 	areaServed: [
 		{ "@type": "State", name: "Illinois" },
 		{ "@type": "City", name: "Chicago" },

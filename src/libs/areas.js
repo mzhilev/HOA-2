@@ -1,8 +1,8 @@
 /**
  * Midwest service areas.
  * Place names are visible directory text, not doorway pages.
- * Northwest Indiana is omitted until Indiana requirements are confirmed.
- * State-statute notes marked [VERIFY] in the plan are not published.
+ * Northwest Indiana is not listed.
+ * State-statute claims are not published.
  */
 
 import { placesBySlug } from "./areaPlaces";

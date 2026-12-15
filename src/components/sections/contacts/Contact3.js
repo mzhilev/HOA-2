@@ -34,10 +34,7 @@ const Contact3 = () => {
 									<span className="icon"><i className="tji-location"></i></span>
 									<div className="body">
 										<span className="label">Office</span>
-										<span>
-											10700 W Higgins Rd, Suite 270, Rosemont, IL 60018
-											<span className="sb-todo">TODO: confirm this is the current business address. The Rosemont office stays until then.</span>
-										</span>
+										<span>10700 W Higgins Rd, Suite 270, Rosemont, IL 60018</span>
 									</div>
 								</li>
 								<li>

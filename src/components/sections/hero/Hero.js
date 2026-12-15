@@ -2,6 +2,7 @@ import {
 	BOOK_CTA,
 	BOOK_URL,
 	LICENSE_LINE,
+	MASTER_SHEET_LINE,
 	PHONE_DISPLAY,
 	PHONE_TEL,
 } from "@/libs/siteCopy";
@@ -89,7 +90,7 @@ const Hero = () => {
 							<strong>We set it up for you</strong>
 							<p>
 								We set up and automate your bills, payments and emails, and
-								build your Master Sheet.
+								build your Master Sheet. {MASTER_SHEET_LINE}
 							</p>
 						</div>
 						<div className="sb-price">

@@ -1,7 +1,7 @@
 import {
 	BOOK_CTA,
 	BOOK_URL,
-	COMMUNICATION_PRICE_TODO,
+	COMMUNICATION_PRICE,
 	PHONE_DISPLAY,
 	PHONE_TEL,
 } from "@/libs/siteCopy";
@@ -159,7 +159,7 @@ const HowItWorks = () => {
 							always answers the phone. Emails and issues are resolved within
 							24-48 hours.
 						</p>
-						<p className="sb-todo">{COMMUNICATION_PRICE_TODO}</p>
+						<p>{COMMUNICATION_PRICE}</p>
 					</article>
 					<article className="sb-card sb-card-dark">
 						<p className="sb-kicker">Ongoing</p>
