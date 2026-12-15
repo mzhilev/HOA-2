@@ -1,4 +1,5 @@
-import PlaceNames from "@/components/sections/areas/PlaceNames";
+import MetroPlaces from "@/components/sections/areas/MetroPlaces";
+import OpenMetroFromHash from "@/components/sections/areas/OpenMetroFromHash";
 import { metros } from "@/libs/areas";
 import {
 	BOOK_CTA,
@@ -45,40 +46,46 @@ const AreasDirectory = () => {
 
 			<section className="sb-section">
 				<div className="sb-wrap">
+					<p className="sb-lead">
+						Open a metro for the city, its neighborhoods, and the suburbs.
+						Names are plain text.
+					</p>
 					<div className="sb-metro-cards">
 						{metros.map((metro) => (
-							<Link key={metro.slug} href={`/areas/${metro.slug}`}>
+							<a key={metro.slug} href={`#${metro.slug}`}>
 								<span className="sb-tag">{metro.tag}</span>
 								<h2 style={{ fontSize: 22, margin: "0 0 6px" }}>{metro.name}</h2>
 								<p className="sb-places" style={{ margin: 0 }}>
 									{metro.cardLine}
 								</p>
-							</Link>
+							</a>
 						))}
 					</div>
+					<div className="sb-directory">
+						{metros.map((metro) => (
+							<details
+								key={metro.slug}
+								id={metro.slug}
+								className="sb-metro"
+								open={metro.slug === "chicagoland"}
+							>
+								<summary>
+									<span>{metro.name}</span>
+									<span className="sb-tag">{metro.tag}</span>
+								</summary>
+								<p className="sb-lead">
+									{metro.sub}{" "}
+									<Link className="sb-link" href={`/areas/${metro.slug}`}>
+										{metro.name} page
+									</Link>
+								</p>
+								<MetroPlaces slug={metro.slug} />
+							</details>
+						))}
+					</div>
+					<OpenMetroFromHash />
 				</div>
 			</section>
-
-			{metros.map((metro) => (
-				<section className="sb-section" key={metro.slug} id={metro.slug}>
-					<div className="sb-wrap">
-						<h2>
-							<Link className="sb-link" href={`/areas/${metro.slug}`}>
-								{metro.name}
-							</Link>
-						</h2>
-						<p className="sb-lead">
-							{metro.sub} {metro.where}
-						</p>
-						{metro.groups.map((group) => (
-							<div className="sb-group" key={group.title}>
-								<h3>{group.title}</h3>
-								<PlaceNames places={group.places} />
-							</div>
-						))}
-					</div>
-				</section>
-			))}
 
 			<section className="sb-section">
 				<div className="sb-wrap">

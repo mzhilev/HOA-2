@@ -1,4 +1,4 @@
-import PlaceNames from "@/components/sections/areas/PlaceNames";
+import MetroPlaces from "@/components/sections/areas/MetroPlaces";
 import { metroFaqs } from "@/libs/areas";
 import {
 	BOOK_CTA,
@@ -103,6 +103,11 @@ const AreaHub = ({ metro }) => {
 					<p className="sb-lead">
 						{metro.where} {COVERAGE}
 					</p>
+					<p className="sb-lead">
+						<Link className="sb-link" href={`/areas#${metro.slug}`}>
+							This list on the areas directory
+						</Link>
+					</p>
 					{metro.links?.length ? (
 						<p className="sb-lead">
 							Chicagoland pages:{" "}
@@ -116,12 +121,7 @@ const AreaHub = ({ metro }) => {
 							))}
 						</p>
 					) : null}
-					{metro.groups.map((group) => (
-						<div className="sb-group" key={group.title}>
-							<h3>{group.title}</h3>
-							<PlaceNames places={group.places} />
-						</div>
-					))}
+					<MetroPlaces slug={metro.slug} />
 					<p className="sb-lead">
 						Don&apos;t see your town? Call{" "}
 						<a className="sb-link" href={PHONE_TEL}>
