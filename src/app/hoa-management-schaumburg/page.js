@@ -66,7 +66,7 @@ const schaumburgFaqs = [
 
 	{
 		title: "Which Schaumburg properties do you serve?",
-		desc: "Townhome and condo associations across Schaumburg, with on-site visits from our Rosemont office a straight run up the tollway.",
+		desc: "Townhome and condo associations across Schaumburg. In person across Chicagoland. Remote management across the Midwest.",
 		initActive: false,
 	},];
 

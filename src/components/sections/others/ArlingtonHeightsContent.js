@@ -47,7 +47,7 @@ const ArlingtonHeightsContent = () => {
 									Owner portal, autopay and a searchable document drive
 								</li>
 								<li>
-									24/7 live support with emergency escalation
+									A real person always answers the phone. Emails and issues are resolved within 24-48 hours.
 								</li>
 								<li>
 									Reserve-first budgets targeting 15-20%+ annual contributions
@@ -76,9 +76,8 @@ const ArlingtonHeightsContent = () => {
 						<div className="condo-content-block">
 							<h3>Local coverage from Rosemont</h3>
 							<p>
-								Arlington Heights is a short drive from our office, so
-								walk-throughs, contractor meetings and board sessions happen
-								in person. The
+								In person across Chicagoland. Remote management across the
+								Midwest. The
 								<Link href="/condo-management-chicago"> condo management program </Link>
 								and
 								<Link href="/association-management-chicago"> association management program </Link>

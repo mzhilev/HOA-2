@@ -6,9 +6,9 @@ import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 
 export const metadata = {
-	title: "Book a free 30-min call",
+	title: "Book a free 30-minute HOA review",
 	description:
-		"Book a free 30-minute call with HOA.Help - review your financials and open issues, and leave with a plan for your Chicago or Illinois association.",
+		"Book a free 30-minute HOA review. Tell us the problem and leave with a plan. No cost, no obligation.",
 	robots: {
 		index: false,
 		follow: true,
@@ -17,7 +17,7 @@ export const metadata = {
 
 const points = [
 	"Review of your financials and open issues",
-	"A step-by-step plan toward the “Promised Land”",
+	"A written plan and the resources to carry it out",
 	"Tools, resources and contacts, free or paid",
 	"The option to do each step yourself or hire us",
 ];
@@ -61,7 +61,7 @@ export default function BookCall() {
 												<Link href="tel:+18477730026">(847) 773-0026</Link> or
 												email{" "}
 												<Link href="mailto:hello@hoa.help">hello@hoa.help</Link>{" "}
-												- a real person answers 24/7.
+												- A real person always answers the phone. Emails and issues are resolved within 24-48 hours.
 											</p>
 										</div>
 									</div>

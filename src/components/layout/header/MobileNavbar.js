@@ -40,11 +40,13 @@ const MobileNavbar = () => {
 													key={item.id}
 													className={isLast ? "mean-last" : ""}
 												>
-													<ScrollLink
-														href={item.path ? item.path : "#"}
-													>
-														{item.name}
-													</ScrollLink>
+													{isHome ? (
+														<ScrollLink href={item.path}>
+															{item.name}
+														</ScrollLink>
+													) : (
+														<Link href={`/${item.path}`}>{item.name}</Link>
+													)}
 												</li>
 											);
 										}

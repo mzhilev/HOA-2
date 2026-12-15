@@ -13,14 +13,14 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 export const metadata = {
 	title: "HOA & Condo Management in Skokie",
 	description:
-		"HOA and condo association management in Skokie, IL - collections, financials, owner portal, reserve-first budgets and 24/7 live support. Free 30-min call.",
+		"HOA and condo management in Skokie. In person across Chicagoland. Free 30-minute HOA review.",
 	alternates: {
 		canonical: "/hoa-management-skokie",
 	},
 	openGraph: {
 		title: "HOA & Condo Management in Skokie | HOA.Help",
 		description:
-			"HOA and condo association management in Skokie, IL - collections, financials, owner portal, reserve-first budgets and 24/7 live support. Free 30-min call.",
+			"HOA and condo management in Skokie. In person across Chicagoland. Free 30-minute HOA review.",
 		url: "https://www.hoa.help/hoa-management-skokie",
 		images: [
 			{
@@ -54,7 +54,7 @@ const skokieFaqs = [
 
 	{
 		title: "Can you help with village code compliance?",
-		desc: "We keep a compliance calendar per building: seasonal inspections, documented walk-throughs and vendor work orders that resolve items before the village sends anything.",
+		desc: "We keep a calendar per building for renewals, inspections and vendor work, so items are handled before the village sends a letter.",
 		initActive: false,
 	},
 
@@ -66,7 +66,7 @@ const skokieFaqs = [
 
 	{
 		title: "Which Skokie properties do you serve?",
-		desc: "Condo and HOA associations along Skokie Boulevard, Dempster, Oakton and the village's townhome communities - with on-site visits from our Rosemont office.",
+		desc: "Condo and HOA associations along Skokie Boulevard, Dempster, Oakton and the village's townhome communities. In person across Chicagoland.",
 		initActive: false,
 	},];
 

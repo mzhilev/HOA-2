@@ -1,87 +1,162 @@
-import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
-import ScrollLink from "@/components/shared/others/ScrollLink";
+import {
+	BOOK_CTA,
+	BOOK_URL,
+	LICENSE_LINE,
+	MASTER_SHEET_LINE,
+	PHONE_DISPLAY,
+	PHONE_TEL,
+} from "@/libs/siteCopy";
 import Image from "next/image";
 import Link from "next/link";
 
+const thumbs = [
+	{
+		src: "/images/buildings/northpointe-ohare.webp",
+		alt: "Northpointe O'Hare",
+		caption: "Northpointe O'Hare",
+	},
+	{
+		src: "/images/buildings/neenah-manor-v3.webp",
+		alt: "Neenah Manor",
+		caption: "Neenah Manor",
+	},
+	{
+		src: "/images/buildings/kristina-courtyards-v2.webp",
+		alt: "Kristina Courtyards",
+		caption: "Kristina Courtyards",
+	},
+	{
+		src: "/images/buildings/east-end-ventures.webp",
+		alt: "East End",
+		caption: "East End",
+	},
+];
+
 const Hero = () => {
 	return (
-		<section className="tj-banner-section section-gap-x">
-			<div className="banner-area">
-				<div className="banner-left-box">
-					<div className="banner-content">
-						<span className="sub-title wow fadeInDown" data-wow-delay=".2s">
-							<i className="tji-home"></i> HOA &amp; Condo Management · Illinois
-						</span>
-						<h1 className="banner-title title-anim">
-							Make Your HOA &amp; Condo Assessments Predictable, <span>Not Special.</span>
-						</h1>
-						<div className="banner-desc-area wow fadeInUp" data-wow-delay=".7s">
-							<div className="banner-desc">
-								Simple, responsive management for self-managed HOAs and condo
-								associations, with 24/7 live support and reserve-first
-								budgeting.
-							</div>
-						</div>
-						<div className="banner-btn-group wow fadeInUp" data-wow-delay=".8s">
-							<ButtonPrimary
-								text={"Book a Free 30-min Call"}
-								url={"/book"}
-							/>
-							<ScrollLink
-								href="#how"
-								className={"text-btn banner-secondary-link"}
-							>
-								<span className="btn-text">
-									<span>See the 2-week onboarding</span>
-								</span>
-							</ScrollLink>
-						</div>
+		<>
+			<section className="sb-hero" aria-label="How HOA.Help helps">
+				<div className="sb-hero-copy">
+					<span className="sb-eyebrow">
+						Free help for self-managed condo &amp; HOA boards · Chicagoland
+						and the Midwest
+					</span>
+					<h1>
+						Make your assessments predictable, <span>not special.</span>
+					</h1>
+					<p className="sb-sub">
+						Tell us what&apos;s not working in a free 30-minute call. We&apos;ll
+						make a plan and share the resources, so your HOA runs smoothly{" "}
+						<strong>without you micromanaging it.</strong> Do it yourself, have
+						us set it up, or hand us the monthly work.
+					</p>
+					<div className="sb-actions">
+						<Link className="sb-btn sb-btn-primary" href={BOOK_URL}>
+							{BOOK_CTA} →
+						</Link>
+						<a className="sb-btn sb-btn-ghost" href="#ways">
+							See the 3 ways we help
+						</a>
 					</div>
-					<div className="banner-shape" aria-hidden="true"></div>
+					<p className="sb-micro">
+						No cost, no obligation. Or call{" "}
+						<a href={PHONE_TEL}>{PHONE_DISPLAY}</a>. A real person always
+						answers.
+					</p>
+					<ul className="sb-chips">
+						<li>Collections &amp; processes organized</li>
+						<li>Reserve-first budgets</li>
+						<li>Written, itemized quote</li>
+					</ul>
 				</div>
-				<div className="banner-right-box">
-					<div className="banner-img">
-						<Image
-							data-speed="0.8"
-							src="/images/hero/chicago-brick-condo-buildings-hero.webp"
-							alt="Brick condo and apartment buildings on a tree-lined Chicago street - HOA and condo management in Chicago by HOA.Help"
-							width={1100}
-							height={825}
-							priority
-							sizes="(max-width: 991px) 100vw, 46vw"
-						/>
+				<aside className="sb-panel" id="ways">
+					<div>
+						<p className="sb-kicker">
+							Effortless management. Effective communication.
+						</p>
+						<h2>Three ways we help. You pick.</h2>
 					</div>
-					<div className="box-area">
-						<div className="customers-box">
-							<div className="customers">
-								<ul>
-									<li className="wow fadeInLeft" data-wow-delay=".5s">
-										<span>
-											<i className="tji-phone"></i>
-										</span>
-									</li>
-									<li className="wow fadeInLeft" data-wow-delay=".6s">
-										<span>
-											<i className="tji-chat"></i>
-										</span>
-									</li>
-								</ul>
-							</div>
-							<div
-								className="customers-number wow fadeInUp"
-								data-wow-delay=".5s"
-							>
-								24/7
-							</div>
-							<p className="customers-text wow fadeInUp" data-wow-delay=".5s">
-								Live support. Call, text, or email - a real person responds and
-								drives resolution within 24-48 hours.
+					<div className="sb-tier sb-tier-free">
+						<div className="sb-tier-num">1</div>
+						<div>
+							<strong>Free plan</strong>
+							<p>30-min call, your plan and our resources. Do it yourself.</p>
+						</div>
+						<div className="sb-price">Free</div>
+					</div>
+					<div className="sb-tier">
+						<div className="sb-tier-num">2</div>
+						<div>
+							<strong>We set it up for you</strong>
+							<p>
+								We set up and automate your bills, payments and emails, and
+								build your Master Sheet. {MASTER_SHEET_LINE}
 							</p>
 						</div>
+						<div className="sb-price">
+							$500
+							<small>one time</small>
+						</div>
 					</div>
+					<div className="sb-tier">
+						<div className="sb-tier-num">3</div>
+						<div>
+							<strong>Monthly management</strong>
+							<p>
+								We run the monthly work. Add owner communication if you want
+								it.
+							</p>
+						</div>
+						<div className="sb-price">
+							from $250
+							<small>per month</small>
+						</div>
+					</div>
+					<p className="sb-proof-label">
+						Buildings we manage: <strong>3 to 150 units</strong>, focused on
+						3-50.
+					</p>
+					<ul className="sb-thumbs">
+						{thumbs.map((thumb) => (
+							<li key={thumb.src}>
+								<figure>
+									<Image
+										src={thumb.src}
+										alt=""
+										width={640}
+										height={480}
+										sizes="140px"
+									/>
+									<figcaption>{thumb.caption}</figcaption>
+								</figure>
+							</li>
+						))}
+					</ul>
+				</aside>
+			</section>
+			<section className="sb-strip" aria-label="Why boards choose HOA.Help">
+				<div>
+					<strong>Licensed in Illinois</strong>
+					{LICENSE_LINE}
 				</div>
-			</div>
-		</section>
+				<div>
+					<strong>A real person answers</strong>
+					Call {PHONE_DISPLAY}. Emails and issues resolved in 24-48 hours
+				</div>
+				<div>
+					<strong>3 to 150 units</strong>
+					We focus on small associations: 3 to 50 units
+				</div>
+				<div>
+					<strong>Reserve-first</strong>
+					Budgets target 15-20%+ yearly reserve contributions
+				</div>
+				<div>
+					<strong>Quote in writing</strong>
+					Itemized, no add-on fees, no auto-renewal traps
+				</div>
+			</section>
+		</>
 	);
 };
 

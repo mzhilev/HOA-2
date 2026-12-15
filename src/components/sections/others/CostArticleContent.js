@@ -26,10 +26,10 @@ const CostArticleContent = () => {
 								HOA and condo management in Chicago typically runs on one of
 								two models: a flat monthly fee for small associations, or a
 								per-unit fee for larger buildings, scaled by service level.
-								Our published starting points are $250/month for basic
-								financials, $500/month for 24/7 availability, and from $25 per
-								unit per month for dedicated management; the final quote
-								depends on units, services and the building's condition. Ask
+								Our published starting points are a free plan, $500 one time
+								to set up and automate bills, payments and emails, and monthly
+								management from $250. The final quote depends on units,
+								services and the building&apos;s condition. Ask
 								which items are extra - emergency coverage, capital project
 								management and collections beyond routine notices are common
 								add-ons in this market. Anyone who quotes you a single number
@@ -47,8 +47,8 @@ const CostArticleContent = () => {
 								exactly what is handled - collections, financials, the owner
 								portal, documents, owner requests and vendor coordination -
 								with no add-on fees and no auto-renewal traps. Options range
-								from financials-only administration to full management with
-								24/7 availability and a dedicated manager; the board decides
+								from doing it yourself with the free plan, to a $500 one-time
+								setup, to monthly management from $250. The board decides
 								how far to go.
 							</p>
 						</div>
@@ -57,8 +57,8 @@ const CostArticleContent = () => {
 							<h3>What changes the price</h3>
 							<p>
 								Four things move a quote more than anything else: the number
-								of units, the level of service (financials only versus
-								round-the-clock support), the age and complexity of the
+								of units, the level of service (the free plan, a one-time
+								setup, or monthly management), the age and complexity of the
 								building (elevators, garages, boilers and older masonry all
 								add vendor management time), and how much history comes with
 								the association - a clean set of records is cheaper to manage

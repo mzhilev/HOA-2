@@ -1,54 +1,38 @@
-import FeatureCard from "@/components/shared/cards/FeatureCard";
+import { COVERAGE, OFFICE_ADDRESS } from "@/libs/siteCopy";
+import Link from "next/link";
 
 const WhereWeWork = () => {
-	const areas = [
-		{
-			title: "On-Site in Illinois",
-			desc: "On-site service across Northern Illinois and Chicagoland - regular walk-throughs, meetings and vendor supervision.",
-			icon: "tji-location",
-		},
-		{
-			title: "Chicago Suburbs & Beyond",
-			desc: "From Rosemont and O'Hare to Chicago, the north suburbs - Evanston, Skokie, Schaumburg, Arlington Heights, Palatine, Des Plaines and Park Ridge - and more of Illinois.",
-			icon: "tji-location-2",
-		},
-		{
-			title: "Our Office",
-			desc: "10700 W Higgins Rd, Suite 270, Rosemont, IL 60018",
-			icon: "tji-home",
-		},
-	];
-
 	return (
-		<section className="tj-choose-section section-gap">
-			<div className="container">
-				<div className="row">
-					<div className="col-12">
-						<div className="sec-heading text-center">
-							<span className="sub-title wow fadeInUp" data-wow-delay=".3s">
-								<i className="tji-location-3"></i> Where We Work
-							</span>
-							<h2 className="sec-title title-anim">
-								Serving <span>Illinois.</span>
-							</h2>
-							<p
-								className="desc wow fadeInUp"
-								data-wow-delay=".4s"
-								style={{ marginTop: 10 }}
-							>
-								On-site across Chicago, the suburbs and more of Illinois -
-								based in Rosemont.
-							</p>
-						</div>
-					</div>
+		<section className="sb-section">
+			<div className="sb-wrap">
+				<h2>Serving the Midwest.</h2>
+				<p className="sb-lead">{COVERAGE}</p>
+				<div className="sb-grid-2">
+					<article className="sb-card">
+						<h3>In person in Chicagoland</h3>
+						<p>
+							Chicago and the suburbs, including Evanston, Skokie, Schaumburg,
+							Arlington Heights and Palatine.{" "}
+							<Link className="sb-link" href="/areas/chicagoland">
+								See Chicagoland
+							</Link>
+							.
+						</p>
+					</article>
+					<article className="sb-card">
+						<h3>Remote across the Midwest</h3>
+						<p>
+							Milwaukee, Detroit, Grand Rapids, the Quad Cities and St. Louis.{" "}
+							<Link className="sb-link" href="/areas">
+								All areas we serve
+							</Link>
+							.
+						</p>
+					</article>
 				</div>
-				<div className="row row-gap-4 rightSwipeWrap justify-content-center">
-					{areas.map((area, idx) => (
-						<div key={idx} className="col-xl-4 col-md-6">
-							<FeatureCard feature={area} idx={idx} />
-						</div>
-					))}
-				</div>
+				<p className="sb-lead" style={{ marginTop: 16 }}>
+					Office: {OFFICE_ADDRESS}
+				</p>
 			</div>
 		</section>
 	);

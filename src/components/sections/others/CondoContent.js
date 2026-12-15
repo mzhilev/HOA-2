@@ -53,7 +53,7 @@ const CondoContent = () => {
 									landscaping
 								</li>
 								<li>
-									24/7 live support with emergency escalation paths
+									A real person always answers the phone. Emails and issues are resolved within 24-48 hours.
 								</li>
 							</ul>
 						</div>

@@ -47,7 +47,7 @@ const SchaumburgContent = () => {
 									minutes and contracts
 								</li>
 								<li>
-									24/7 live support for owners and emergency escalation
+									A real person always answers the phone. Emails and issues are resolved within 24-48 hours.
 								</li>
 								<li>
 									Reserve-first budgets and long-range roofing, siding and
@@ -75,9 +75,8 @@ const SchaumburgContent = () => {
 						<div className="condo-content-block">
 							<h3>Serving Schaumburg from Rosemont</h3>
 							<p>
-								Schaumburg is a straight run up the tollway from our office,
-								so walk-throughs, vendor supervision and board meetings are
-								in person. The
+								In person across Chicagoland. Remote management across the
+								Midwest. The
 								<Link href="/condo-management-chicago"> condo management program </Link>,
 								<Link href="/association-management-chicago"> association management program </Link>
 								and neighboring

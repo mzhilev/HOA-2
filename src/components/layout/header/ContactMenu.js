@@ -1,4 +1,6 @@
 "use client";
+import { COVERAGE, RESPONSE_PROMISE } from "@/libs/siteCopy";
+import Image from "next/image";
 import Link from "next/link";
 
 const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
@@ -23,11 +25,12 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 						<div className="hamburger_top d-flex align-items-center justify-content-between">
 							<div className="hamburger_logo">
 								<Link href="/" className="mobile_logo" onClick={handleClick}>
-									<img
+									<Image
 										src="/images/logos/hoa-help-logo-light.webp"
 										alt="HOA.Help"
-										width={1559}
-										height={915}
+										width={560}
+										height={297}
+										sizes="100px"
 									/>
 								</Link>
 							</div>
@@ -54,9 +57,8 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 						</div>
 						<div className="offcanvas-text">
 							<p>
-								Simple, responsive management for self-managed HOAs and condo
-								associations - with 24/7 live support and reserve-first
-								budgeting. Always available. Forever financially secure.
+								Plain-English management for condo and HOA boards. Predictable,
+								not special. {COVERAGE} {RESPONSE_PROMISE}
 							</p>
 						</div>
 						<div className="hamburger-infos">

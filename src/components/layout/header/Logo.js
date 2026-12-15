@@ -7,12 +7,11 @@ const Logo = ({ headerType, isStickyHeader }) => {
 		<div className="site_logo">
 			<Link className="logo" href="/">
 				<Image
-					src="/images/logos/hoa-help-logo.png"
+					src="/images/logos/hoa-help-logo.webp"
 					alt="HOA.Help"
-					width={1530}
-					height={871}
-					style={{ height: "auto" }}
-					sizes="136px"
+					width={560}
+					height={294}
+					sizes="120px"
 					priority
 				/>
 			</Link>

@@ -9,12 +9,11 @@ const Contact3 = () => {
 					<div className="col-lg-6">
 						<div className="contact-form contact-direct wow fadeInUp" data-wow-delay=".1s">
 							<h2 className="title">
-								Talk to a real person - 24/7.
+								Talk to a real person.
 							</h2>
 							<p className="contact-intro">
-								No forms, no call centers. Call, text or email and a real
-								person responds - usually within 24-48 hours, faster in an
-								emergency.
+								No call centers. A real person always answers the phone.
+								Emails and issues are resolved within 24-48 hours.
 							</p>
 							<ul className="contact-direct-list">
 								<li>
@@ -42,13 +41,13 @@ const Contact3 = () => {
 									<span className="icon"><i className="tji-clock"></i></span>
 									<div className="body">
 										<span className="label">Hours</span>
-										<span>24/7 live support - a real person answers</span>
+										<span>A real person always answers the phone. Emails and issues are resolved within 24-48 hours.</span>
 									</div>
 								</li>
 							</ul>
 							<div className="contact-direct-btn">
 								<ButtonPrimary
-									text={"Book a Free 30-min Call"}
+									text={"Book a free 30-minute HOA review"}
 									url={"/book"}
 								/>
 							</div>

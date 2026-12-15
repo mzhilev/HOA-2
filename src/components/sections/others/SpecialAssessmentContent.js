@@ -16,7 +16,7 @@ const SpecialAssessmentContent = () => {
 							<p className="desc wow fadeInUp" data-wow-delay=".4s">
 								What a special assessment is, how Illinois boards approve one,
 								how the amount is calculated and what owners and boards can do
-								about it.
+								about it. This guide covers Illinois. Other states differ.
 							</p>
 						</div>
 

@@ -1,4 +1,5 @@
 "use client";
+import { NAV_CTA, BOOK_URL } from "@/libs/siteCopy";
 import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 import useIsSticky from "@/hooks/useIsSticky";
 import Link from "next/link";
@@ -100,10 +101,7 @@ const Header = ({
 									</div>
 									{headerType !== 5 ? (
 										<div className="header-button">
-											<ButtonPrimary
-												text={"Book a Free Call"}
-												url={"/book"}
-											/>
+											<ButtonPrimary text={NAV_CTA} url={BOOK_URL} />
 										</div>
 									) : (
 										""

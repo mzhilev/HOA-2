@@ -77,7 +77,7 @@ export default function ThankYou() {
 												<Link href="tel:+18477730026">(847) 773-0026</Link>, or
 												email{" "}
 												<Link href="mailto:hello@hoa.help">hello@hoa.help</Link>{" "}
-												- a real person answers 24/7.
+												- A real person always answers the phone. Emails and issues are resolved within 24-48 hours.
 											</p>
 										</div>
 

@@ -13,7 +13,7 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 export const metadata = {
 	title: "HOA & Condo Management in Evanston",
 	description:
-		"HOA and condo management in Evanston, IL - collections, financials, owner portal, reserve-first budgets and 24/7 support from a local Rosemont team.",
+		"HOA and condo management in Evanston. In person across Chicagoland. Free 30-minute HOA review.",
 	alternates: {
 		canonical: "/hoa-management-evanston",
 	},
@@ -46,7 +46,7 @@ const evanstonFaqs = [
 	},
 	{
 		title: "How close is your team to Evanston?",
-		desc: "Our office is in Rosemont, a short drive from Evanston - we do regular walk-throughs, meet contractors on site and hold board meetings in person when the board prefers it.",
+		desc: "In person across Chicagoland. Remote management across the Midwest. A real person always answers the phone. Emails and issues are resolved within 24-48 hours.",
 		initActive: false,
 	},
 	{

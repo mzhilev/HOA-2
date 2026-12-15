@@ -98,10 +98,8 @@ const AccountingContent = () => {
 						<div className="condo-content-block">
 							<h3>Bookkeeping alone, or the full program</h3>
 							<p>
-								Some boards only need the financial side handled - that's our
-								Basic Financials tier. Others want accounting
-								plus 24/7 support and vendor coordination, which is the
-								Always Here tier. If your building also needs day-to-day
+								Some boards only need the financial side handled. Others want
+								accounting plus vendor coordination. If your building also needs day-to-day
 								management, the
 								<Link href="/condo-management-chicago"> condo management program </Link>
 								and

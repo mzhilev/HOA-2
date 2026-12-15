@@ -13,14 +13,14 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 export const metadata = {
 	title: "Condo Management Companies in Chicago",
 	description:
-		"Condo association management in Chicago - collections, real-time financials, owner portal, 24/7 support and reserve-first budgets. Free 30-min call.",
+		"Condo association management in Chicago. Collections, financials, owner portal and reserve-first budgets. Free 30-minute HOA review.",
 	alternates: {
 		canonical: "/condo-management-chicago",
 	},
 	openGraph: {
 		title: "Condo Management Companies in Chicago | HOA.Help",
 		description:
-			"Full-service condo association management in Chicago - collections, financials, owner portal, 24/7 live support and reserve-first budgeting.",
+			"Condo association management in Chicago. Collections, financials, owner portal and reserve-first budgets.",
 		url: "https://www.hoa.help/condo-management-chicago",
 		images: [
 			{
@@ -36,7 +36,7 @@ export const metadata = {
 const condoFaqs = [
 	{
 		title: "What does condo association management include?",
-		desc: "Assessment collections and bill pay, real-time financials and board reporting, the owner web portal and document drive, 24/7 live support, reserve-first budgeting, and vendor coordination - your board keeps every decision.",
+		desc: "Assessment collections and bill pay, real-time financials and board reporting, the owner portal and document drive, reserve-first budgeting and vendor coordination. A real person always answers the phone. The board keeps every decision.",
 		initActive: true,
 	},
 	{
@@ -66,7 +66,7 @@ const condoFaqs = [
 	},
 	{
 		title: "Which Chicago neighborhoods do you serve?",
-		desc: "We serve condo associations across Chicago and the north side, plus Rosemont, Schiller Park and the north suburbs. On-site walk-throughs, meetings and vendor supervision are included across our service area.",
+		desc: "In person across Chicagoland, including Chicago, Rosemont and Schiller Park. Remote management across the Midwest.",
 		initActive: false,
 	},
 ];

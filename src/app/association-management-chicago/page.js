@@ -13,14 +13,14 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 export const metadata = {
 	title: "Association Management in Chicago",
 	description:
-		"Association management for self-managed Chicago HOAs and condos - governance support, reserve-first budgets, collections and 24/7 live support. Free call.",
+		"Association management for self-managed Chicago HOAs and condos. Reserve-first budgets and collections. Free 30-minute HOA review.",
 	alternates: {
 		canonical: "/association-management-chicago",
 	},
 	openGraph: {
 		title: "Association Management in Chicago | HOA.Help",
 		description:
-			"Association management for self-managed HOAs and condo associations in Chicago - governance support, reserve-first budgets, collections and 24/7 live support.",
+			"Association management for self-managed Chicago HOAs and condos. Reserve-first budgets and collections.",
 		url: "https://www.hoa.help/association-management-chicago",
 		images: [
 			{
@@ -36,7 +36,7 @@ export const metadata = {
 const associationFaqs = [
 	{
 		title: "What does a Chicago association management company do?",
-		desc: "Assessment collections and bill pay, real-time financials and board reporting, meeting and records support, the owner portal and document drive, 24/7 live support, reserve-first budgeting and vendor coordination - with every decision staying with the board.",
+		desc: "Assessment collections and bill pay, real-time financials, meeting support, the owner portal, reserve-first budgeting and vendor coordination. The board keeps every decision.",
 		initActive: true,
 	},
 	{
@@ -66,7 +66,7 @@ const associationFaqs = [
 	},
 	{
 		title: "Which areas do you serve?",
-		desc: "We serve associations across Illinois only - on-site in Chicago, Rosemont, Schiller Park, the suburbs and beyond. As we grow into other markets, service areas will be announced here.",
+		desc: "In person across Chicagoland. Remote management across the Midwest. See the areas directory.",
 		initActive: false,
 	},
 ];

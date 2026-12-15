@@ -45,7 +45,7 @@ const PalatineContent = () => {
 									Owner portal, autopay and document drive
 								</li>
 								<li>
-									24/7 live support with emergency escalation
+									A real person always answers the phone. Emails and issues are resolved within 24-48 hours.
 								</li>
 								<li>
 									Reserve-first budgets targeting 15-20%+ annual contributions
@@ -72,11 +72,10 @@ const PalatineContent = () => {
 						</div>
 
 						<div className="condo-content-block">
-							<h3>Close to Rosemont, on site when it matters</h3>
+							<h3>In person in Chicagoland</h3>
 							<p>
-								Palatine is a straight run up the tollway from our office -
-								walk-throughs, vendor supervision and board meetings happen
-								in person. The
+								In person across Chicagoland. Remote management across the
+								Midwest. The
 								<Link href="/condo-management-chicago"> condo management program </Link>
 								and
 								<Link href="/association-management-chicago"> association management program </Link>

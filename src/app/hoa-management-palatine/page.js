@@ -13,14 +13,14 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 export const metadata = {
 	title: "HOA Management in Palatine",
 	description:
-		"HOA and condo association management in Palatine, IL - collections, reserve-first budgets, water and winter planning, 24/7 live support. Free 30-min call.",
+		"HOA and condo management in Palatine. In person across Chicagoland. Free 30-minute HOA review.",
 	alternates: {
 		canonical: "/hoa-management-palatine",
 	},
 	openGraph: {
 		title: "HOA Management in Palatine | HOA.Help",
 		description:
-			"HOA and condo association management in Palatine, IL - collections, reserve-first budgets, water and winter planning, 24/7 live support. Free 30-min call.",
+			"HOA and condo management in Palatine. In person across Chicagoland. Free 30-minute HOA review.",
 		url: "https://www.hoa.help/hoa-management-palatine",
 		images: [
 			{
@@ -66,7 +66,7 @@ const palatineFaqs = [
 
 	{
 		title: "Which Palatine properties do you serve?",
-		desc: "Condo and HOA associations downtown, through the subdivisions and the historic core - on-site from our Rosemont office up the tollway.",
+		desc: "Condo and HOA associations downtown, through the subdivisions and the historic core. In person across Chicagoland.",
 		initActive: false,
 	},];
 

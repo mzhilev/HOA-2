@@ -16,7 +16,7 @@ const ReserveStudyContent = () => {
 							<p className="desc wow fadeInUp" data-wow-delay=".4s">
 								What a reserve study actually contains, how Illinois boards use
 								one, how often to update it and the warning signs that yours is
-								out of date.
+								out of date. This guide covers Illinois. Other states differ.
 							</p>
 						</div>
 

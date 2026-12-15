@@ -1,6 +1,5 @@
 import Footer from "@/components/layout/footer/Footer";
 import Header from "@/components/layout/header/Header";
-import Cta from "@/components/sections/cta/Cta";
 import HeroInner from "@/components/sections/hero/HeroInner";
 import CookiesPrimary from "@/components/sections/others/CookiesPrimary";
 import HeaderSpace from "@/components/shared/others/HeaderSpace";
@@ -44,7 +43,6 @@ export default function Cookies() {
 							breadcrums={[{ name: "Cookies", path: "/cookies" }]}
 						/>
 						<CookiesPrimary />
-						<Cta />
 					</main>
 					<Footer />
 				</div>

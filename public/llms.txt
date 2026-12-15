@@ -1,22 +1,23 @@
 # HOA.Help
 
-> HOA and condo association management for self-managed boards across Chicago, Rosemont, Schiller Park and Illinois. Assessment collections, financials, owner portal, reserve-first budgeting, vendor coordination and 24/7 live support. Plans start at $250 per month for basic financials, with a written quote after a free financial and issues review.
+> In person across Chicagoland. Remote management across the Midwest. Free 30-minute HOA review, a one-time setup for $500, and monthly management from $250. A real person always answers the phone. Emails and issues are resolved within 24-48 hours. Buildings from 3 to 150 units. Our focus is 3 to 50.
 
 ## Services
-- [Condo management in Chicago](https://www.hoa.help/condo-management-chicago): full-service management for Chicago condominium associations, from high-rises to vintage walk-ups.
-- [Association management in Chicago](https://www.hoa.help/association-management-chicago): HOA and townhome association management with documented bids and reserve-first budgets.
+- [How it works](https://www.hoa.help/how-it-works): six enrollment steps, three modules a director can run, optional communication, and monthly management.
+- [Condo management in Chicago](https://www.hoa.help/condo-management-chicago): management for Chicago condominium associations.
+- [Association management in Chicago](https://www.hoa.help/association-management-chicago): HOA and townhome association management.
 - [HOA accounting services](https://www.hoa.help/services/hoa-accounting): collections, bill pay, monthly financials and reserve tracking.
-- [Self-managed HOA support](https://www.hoa.help/services/self-managed-hoa-support): hybrid support for boards that keep decisions and hand over administration.
+- [Self-managed HOA support](https://www.hoa.help/services/self-managed-hoa-support): a free plan for boards that keep the work, or a setup if they want it done.
 
 ## Guides
-- [HOA and condo management in Chicago: a board member's guide](https://www.hoa.help/hoa-management-guide-chicago): scope, costs, choosing a manager and switching.
+- [HOA and condo management in Chicago: a board member's guide](https://www.hoa.help/hoa-management-guide-chicago): scope, costs, choosing a manager and switching. Illinois guide. Other states differ.
 - [How to switch HOA management companies in Chicago](https://www.hoa.help/how-to-switch-hoa-management-chicago): notice, records, bank accounts, owner communication, first 30 days.
-- [Special assessments in Illinois HOAs and condos](https://www.hoa.help/special-assessments-hoa-illinois): how boards approve one, how the amount is split, payment options.
-- [HOA reserve studies in Illinois](https://www.hoa.help/hoa-reserve-study-illinois): components, funding targets, percent funded, update cadence.
-- [HOA management cost in Chicago](https://www.hoa.help/hoa-management-cost-chicago): pricing models, what changes a quote, contract red flags.
+- [Special assessments in Illinois HOAs and condos](https://www.hoa.help/special-assessments-hoa-illinois): Illinois guide. Other states differ.
+- [HOA reserve studies in Illinois](https://www.hoa.help/hoa-reserve-study-illinois): Illinois guide. Other states differ.
+- [HOA management cost in Chicago](https://www.hoa.help/hoa-management-cost-chicago): free plan, $500 one-time setup, monthly management from $250.
 
 ## Service areas
-Chicago, Rosemont, Schiller Park, Evanston, Skokie, Schaumburg, Arlington Heights, Palatine and more of Illinois (Illinois only).
+In person across Chicagoland. Remote management across the Midwest: Milwaukee, Detroit, Grand Rapids, the Quad Cities (Davenport) and St. Louis. Directory: https://www.hoa.help/areas
 
 ## Company
 - [About HOA.Help](https://www.hoa.help/about)
@@ -25,5 +26,6 @@ Chicago, Rosemont, Schiller Park, Evanston, Skokie, Schaumburg, Arlington Height
 - Address: 10700 W Higgins Rd, Suite 270, Rosemont, IL 60018
 - Phone: (847) 773-0026
 - Email: hello@hoa.help
-- Hours: 24/7 live support; office visits by appointment
+- A real person always answers the phone. Emails and issues are resolved within 24-48 hours.
+- Licenses: IL Community Association Management Firm Lic. 291000102 (MKZ Management, LLC). IL Licensed Community Association Manager Lic. 261003174 (Mihail Zhilev).
 - Owner portal: https://app.hoa.help
