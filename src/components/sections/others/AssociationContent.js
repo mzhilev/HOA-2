@@ -53,11 +53,10 @@ const AssociationContent = () => {
 								Search for HOA management companies near me in Chicago and
 								most results lead to national firms running call centers
 								several states away. A volunteer board with a leaking roof
-								needs the opposite: a manager who answers, understands the
-								building, and can walk it when it matters. Our association
-								management company is based in Rosemont and on-site across
-								Chicago and the suburbs - so hoa management here means a
-								local person, not a ticket number.
+								needs the opposite: a person who answers. Our association
+								management company is based in Rosemont. In person across
+								Chicagoland. Remote management across the Midwest. HOA
+								management here means a real person, not a ticket number.
 								If your building is a condominium rather than an HOA, the
 								<Link href="/condo-management-chicago"> condo management in Chicago </Link>
 								page covers the condo-specific side of the same work.

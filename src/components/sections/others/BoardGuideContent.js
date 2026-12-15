@@ -195,7 +195,7 @@ const BoardGuideContent = () => {
 								</li>
 								<li>
 									<strong>Availability</strong> - defined response commitments,
-									24/7 support and emergency escalation
+									A real person always answers the phone. Emails and issues are resolved within 24-48 hours.
 								</li>
 							</ul>
 							<p>

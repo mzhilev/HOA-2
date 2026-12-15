@@ -51,8 +51,9 @@ const AboutContent = () => {
 									no auto-renewal traps
 								</li>
 								<li>
-									<strong>A real person, 24/7</strong> - call, text or email
-									and get a human who drives the issue to resolution
+									<strong>A real person answers</strong> - a real person always
+									answers the phone. Emails and issues are resolved within
+									24-48 hours
 								</li>
 							</ul>
 						</div>
@@ -64,8 +65,7 @@ const AboutContent = () => {
 								enabled, roster and vendor logins collected, welcome packets
 								sent, board trained. From then on the rhythm is monthly
 								financials, quarterly board reporting, annual budget season
-								and reserve review - with a manager who walks the building
-								rather than reading about it. You can see the workings on the
+								and reserve review. You can see the workings on the
 								<Link href="/condo-management-chicago"> condo management </Link>
 								and
 								<Link href="/association-management-chicago"> association management </Link>
@@ -78,10 +78,10 @@ const AboutContent = () => {
 						<div className="condo-content-block">
 							<h3>Where we work</h3>
 							<p>
-								On-site across Chicago, Rosemont, Schiller Park, Evanston,
-								Skokie, Schaumburg, Arlington Heights, Palatine and more of
-								Illinois. We serve Illinois only - depth in one state beats a
-								national map with nobody local on it.
+								In person across Chicagoland. Remote management across the
+								Midwest. Chicago, Rosemont, Schiller Park, Evanston, Skokie,
+								Schaumburg, Arlington Heights and Palatine are part of the
+								in-person area.
 							</p>
 						</div>
 					</div>

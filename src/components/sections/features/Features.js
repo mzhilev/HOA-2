@@ -3,8 +3,8 @@ import FeatureCard from "@/components/shared/cards/FeatureCard";
 const Features = ({ type }) => {
 	const features = [
 		{
-			title: "24/7 Live Support",
-			desc: "Call, text, or email - a real person responds and drives resolution within 24-48 hours.",
+			title: "A real person answers",
+			desc: "A real person always answers the phone. Emails and issues are resolved within 24-48 hours.",
 			icon: "tji-support",
 		},
 		{
@@ -13,7 +13,7 @@ const Features = ({ type }) => {
 			icon: "tji-growth",
 		},
 		{
-			title: "Never Special Mindset",
+			title: "Predictable assessments",
 			desc: "Tight financial controls and predictive maintenance to avoid surprise special assessments.",
 			icon: "tji-innovative",
 		},

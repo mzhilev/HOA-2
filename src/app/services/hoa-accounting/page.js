@@ -41,7 +41,7 @@ const hoaaccountingFaqs = [
 
 	{
 		title: "How much does HOA bookkeeping cost?",
-		desc: "The Basic Financials tier covers assessments, bill pay, real-time financials and the owner portal - quoted in writing after a free review, so the board knows the scope before signing.",
+		desc: "Setup and monthly management cover assessments, bill pay, financials and the owner portal. The quote is in writing after a free review, so the board knows the scope before signing.",
 		initActive: false,
 	},
 

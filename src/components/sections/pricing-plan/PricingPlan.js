@@ -26,15 +26,11 @@ const PricingPlan = ({ type = 1 }) => {
 									type === 2 || type === 3 ? "title-anim" : "text-anim"
 								}`}
 							>
-								Choose what fits - <span>upgrade any time.</span>
+								Three ways to work with us.
 							</h2>
-							<p
-								className="desc wow fadeInUp"
-								data-wow-delay=".4s"
-								style={{ marginTop: 10 }}
-							>
-								Simple tiers that scale with your needs. Starting prices - your
-								final quote follows the free review.
+							<p className="desc" style={{ marginTop: 10 }}>
+								Free plan, a one-time setup, or monthly management. The quote
+								is in writing before anything starts.
 							</p>
 						</div>
 					</div>
@@ -42,12 +38,6 @@ const PricingPlan = ({ type = 1 }) => {
 				<div className="row row-gap-4">
 					<PricingPlanItems />
 				</div>
-			</div>
-			<div className="bg-shape-1">
-				<img src="/images/shape/pattern-2.svg" alt="" width="370" height="590" aria-hidden="true" />
-			</div>
-			<div className="bg-shape-2">
-				<img src="/images/shape/pattern-3.svg" alt="" width="370" height="590" aria-hidden="true" />
 			</div>
 		</section>
 	);

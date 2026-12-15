@@ -12,14 +12,14 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 export const metadata = {
 	title: "How Much Does HOA Management Cost in Chicago? (2026)",
 	description:
-		"HOA management in Chicago starts at $250/month for basic financials, $500 for 24/7 support, from $25 per unit for full management. See what changes a quote.",
+		"HOA management in Chicago: free 30-minute review, $500 one time to set up, monthly management from $250.",
 	alternates: {
 		canonical: "/hoa-management-cost-chicago",
 	},
 	openGraph: {
 		title: "How Much Does HOA Management Cost in Chicago? (2026) | HOA.Help",
 		description:
-			"HOA management in Chicago starts at $250/month for basic financials, $500 for 24/7 support, from $25 per unit for full management. See what changes a quote.",
+			"HOA management in Chicago: free 30-minute review, $500 one time to set up, monthly management from $250.",
 		url: "https://www.hoa.help/hoa-management-cost-chicago",
 		images: [
 			{
@@ -35,13 +35,13 @@ export const metadata = {
 const hoamanagementcostchicagoFaqs = [
 	{
 		title: "How much does HOA management cost in Chicago?",
-		desc: "Tiers start at $250/month for basic financials and $500/month for 24/7 availability, with dedicated management starting from $25 per unit per month. The final quote depends on unit count, service level, building age and the condition of the records - every board starts with a free review and a written, itemized quote.",
+		desc: "Free plan. $500 one time if we set it up. Monthly management from $250. The final quote depends on unit count, service level, building age and the condition of the records. Every board starts with a free 30-minute review and a written, itemized quote.",
 		initActive: true,
 	},
 
 	{
 		title: "What is included in the monthly fee?",
-		desc: "At minimum: assessment billing and collections, vendor bill pay, monthly financials and the owner portal. Higher tiers add 24/7 support, emergency response, a named manager and capital project support.",
+		desc: "The free plan is a 30-minute call, a written plan and resources. Setup covers bills, payments, emails and a Master Sheet. Monthly management runs the books, collections, bills and calendar. The board makes every decision.",
 		initActive: false,
 	},
 

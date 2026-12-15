@@ -1,3 +1,4 @@
+import { BOOK_CTA, BOOK_URL } from "@/libs/siteCopy";
 import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 import FaqItem from "@/components/shared/faq/FaqItem";
 import BootstrapWrapper from "@/components/shared/wrappers/BootstrapWrapper";
@@ -6,28 +7,33 @@ import Link from "next/link";
 
 const defaultItems = [
 		{
-			title: "Do we need to prepare anything for the call?",
-			desc: "No. Just bring your questions and issues. The call is free, with no paperwork and no obligation.",
+			title: "Is the 30-minute review really free?",
+			desc: "Yes. You tell us the problem. You leave with a plan and resources.",
 			initActive: true,
 		},
 		{
-			title: "How fast can you take over management?",
-			desc: "Our onboarding playbook gets you live in about two weeks, including software setup, welcome packets, and vendor coordination.",
+			title: "Can we just do it ourselves?",
+			desc: "Yes. The plan is free. If you'd rather not, we can set it up for $500 one time.",
 			initActive: false,
 		},
 		{
-			title: "How do you help us avoid special assessments?",
-			desc: "We push conservative, reserve-first budgets (targeting 15-20%+) and strict expense control, so emergencies don't become crises.",
+			title: "What does it cost?",
+			desc: "Free plan. $500 one time to set up. Monthly management from $250 a month. Written quote first.",
 			initActive: false,
 		},
 		{
-			title: "Do you work with self-managed associations?",
-			desc: "Yes - self-managed associations are our focus. We handle the repetitive work: assessment collections, financials prep, a virtual drive for your documents, requests and issue handling, and vendor management. Your board still makes every decision and stays in control.",
+			title: "Who answers when we call?",
+			desc: "A real person, always. Emails and issues are resolved within 24-48 hours.",
+			initActive: false,
+		},
+		{
+			title: "Do we still make the decisions?",
+			desc: "Yes. The board decides. We prepare and run.",
 			initActive: false,
 		},
 		{
 			title: "Where do you work?",
-			desc: "We currently serve associations across Illinois only - on-site in Chicago, Rosemont, Schiller Park, the suburbs and beyond. As we grow into other markets, service areas will be announced here.",
+			desc: "In person across Chicagoland. Remote management across the Midwest. See all areas at hoa.help/areas.",
 			initActive: false,
 		},
 	];
@@ -71,10 +77,7 @@ const Faq2 = ({ type = 1, items: customItems }) => {
 									Everything boards usually ask before the free call.
 								</p>
 								<div className="wow fadeInUp" data-wow-delay=".8s">
-									<ButtonPrimary
-										text={"Book a Free 30-min Call"}
-										url={"/book"}
-									/>
+									<ButtonPrimary text={BOOK_CTA} url={BOOK_URL} />
 								</div>
 							</div>
 						</div>
@@ -99,7 +102,7 @@ const Faq2 = ({ type = 1, items: customItems }) => {
 								</div>
 								<div className="box-area ">
 									<div className="call-box">
-										<h3 className="title">Book a Free 30-min Call?</h3>
+										<h3 className="title">Book a free 30-minute HOA review?</h3>
 										<span className="call-icon">
 											<i className="tji-phone"></i>
 										</span>

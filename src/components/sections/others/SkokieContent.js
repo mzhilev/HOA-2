@@ -47,7 +47,7 @@ const SkokieContent = () => {
 									insurance certificates
 								</li>
 								<li>
-									24/7 live support with emergency escalation
+									A real person always answers the phone. Emails and issues are resolved within 24-48 hours.
 								</li>
 								<li>
 									Reserve-first budgets targeting 15-20%+ annual contributions
@@ -64,19 +64,18 @@ const SkokieContent = () => {
 								Skokie enforces property standards closely - violations over
 								sidewalks, signage, landscaping or exterior maintenance move
 								quickly. Our managers keep a compliance calendar for each
-								building: seasonal inspections, documented walk-throughs and
-								vendor work orders that resolve items before the village has
+								building: renewals, inspections and vendor work that resolve
+								items before the village has
 								to send anything. Boards see the paper trail, not a surprise
 								fine.
 							</p>
 						</div>
 
 						<div className="condo-content-block">
-							<h3>Nearby, on-site, and reachable</h3>
+							<h3>In person in Chicagoland</h3>
 							<p>
-								Our Rosemont office is a short drive from Skokie, so
-								walk-throughs, contractor meetings and board sessions happen
-								in person. The
+								In person across Chicagoland. Remote management across the
+								Midwest. The
 								<Link href="/condo-management-chicago"> condo management program </Link>
 								and
 								<Link href="/association-management-chicago"> association management program </Link>

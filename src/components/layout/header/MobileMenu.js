@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import MobileNavbar from "./MobileNavbar";
 
@@ -23,11 +24,12 @@ const MobileMenu = ({ isMobileMenuOpen, setIsMobileMenuOpen }) => {
 						<div className="hamburger_top d-flex align-items-center justify-content-between">
 							<div className="hamburger_logo">
 								<Link href="/" className="mobile_logo" onClick={handleClick}>
-									<img
+									<Image
 										src="/images/logos/hoa-help-logo-light.webp"
 										alt="HOA.Help"
-										width={1559}
-										height={915}
+										width={560}
+										height={297}
+										sizes="100px"
 									/>
 								</Link>
 							</div>
@@ -58,12 +60,6 @@ const MobileMenu = ({ isMobileMenuOpen, setIsMobileMenuOpen }) => {
 						<div className="contact-info">
 							<div className="contact-item">
 								<Link className="contact-link" href="https://app.hoa.help/web/login?redirect=/my/hoa" target="_blank" rel="noopener noreferrer">Owners &amp; Boards</Link>
-							</div>
-							<div className="contact-item">
-								<Link className="contact-link" href="https://app.hoa.help/web/login?redirect=/odoo" target="_blank" rel="noopener noreferrer">Managers</Link>
-							</div>
-							<div className="contact-item">
-								<Link className="contact-link" href="https://app.hoa.help/web/login?redirect=/odoo/crm" target="_blank" rel="noopener noreferrer">Sales Reps</Link>
 							</div>
 							<div className="contact-item">
 								<Link className="contact-link" href="https://www.managebuilding.com/Resident/portal/login" target="_blank" rel="noopener noreferrer">Current residents (Buildium)</Link>

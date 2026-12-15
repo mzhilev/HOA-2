@@ -34,9 +34,11 @@ const TermsPrimary = () => {
 								<h3>2. Services</h3>
 								<p>
 									HOA.Help provides condominium and HOA management services in
-									Illinois, including assessment collections, financial
-									reporting, owner portals, vendor coordination and 24/7 live
-									support. The scope for any association is defined in its
+									person across Chicagoland and remotely across the Midwest,
+									including assessment collections, financial reporting,
+									owner portals and vendor coordination. A real person always
+									answers the phone. Emails and issues are resolved within
+									24-48 hours. The scope for any association is defined in its
 									written management agreement. Nothing on this website is
 									legal, tax or accounting advice for any board or owner.
 								</p>

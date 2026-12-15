@@ -1,8 +1,8 @@
 [
 	{
 		"id": 1,
-		"name": "How It Works",
-		"path": "#how"
+		"name": "How it works",
+		"path": "/how-it-works"
 	},
 	{
 		"id": 2,
@@ -34,32 +34,42 @@
 	{
 		"id": 3,
 		"name": "Areas",
-		"path": "#",
+		"path": "/areas",
 		"submenu": [
 			{
 				"id": 1,
-				"name": "Evanston",
-				"path": "/hoa-management-evanston"
+				"name": "Chicagoland",
+				"path": "/areas/chicagoland"
 			},
 			{
 				"id": 2,
-				"name": "Skokie",
-				"path": "/hoa-management-skokie"
+				"name": "Milwaukee",
+				"path": "/areas/milwaukee"
 			},
 			{
 				"id": 3,
-				"name": "Schaumburg",
-				"path": "/hoa-management-schaumburg"
+				"name": "Detroit",
+				"path": "/areas/detroit"
 			},
 			{
 				"id": 4,
-				"name": "Arlington Heights",
-				"path": "/hoa-management-arlington-heights"
+				"name": "Grand Rapids",
+				"path": "/areas/grand-rapids"
 			},
 			{
 				"id": 5,
-				"name": "Palatine",
-				"path": "/hoa-management-palatine"
+				"name": "Quad Cities (Davenport)",
+				"path": "/areas/quad-cities"
+			},
+			{
+				"id": 6,
+				"name": "St. Louis",
+				"path": "/areas/st-louis"
+			},
+			{
+				"id": 7,
+				"name": "All Midwest",
+				"path": "/areas"
 			}
 		]
 	},

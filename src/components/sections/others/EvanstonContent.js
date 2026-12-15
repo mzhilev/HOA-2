@@ -11,8 +11,7 @@ const EvanstonContent = () => {
 								<i className="tji-location"></i> Evanston, Illinois
 							</span>
 							<h2 className="sec-title title-anim">
-								Local HOA &amp; Condo Management,{" "}
-								<span>Minutes from Rosemont.</span>
+								HOA and condo management <span>in Evanston.</span>
 							</h2>
 						</div>
 
@@ -27,8 +26,7 @@ const EvanstonContent = () => {
 								buildings fight wind-driven rain and salt air on masonry and
 								windows; vintage walk-ups carry plumbing and radiator systems
 								that need real reserve planning; townhome HOAs wrestle with
-								landscaping contracts and shared driveway maintenance. We
-								walk the building, read the governing documents, and price
+								landscaping contracts and shared driveway maintenance. We read the governing documents and price
 								management against what the property actually needs.
 							</p>
 						</div>
@@ -47,8 +45,7 @@ const EvanstonContent = () => {
 									and minutes
 								</li>
 								<li>
-									24/7 live support - call, text or email, with emergency
-									escalation
+									A real person always answers the phone. Emails and issues are resolved within 24-48 hours.
 								</li>
 								<li>
 									Reserve-first budgets targeting 15-20%+ annual contributions
@@ -61,16 +58,13 @@ const EvanstonContent = () => {
 						</div>
 
 						<div className="condo-content-block">
-							<h3>Close enough to walk the property</h3>
+							<h3>In person in Chicagoland</h3>
 							<p>
-								HOA and condo management works better when the manager can
-								actually get to the building. Our office in Rosemont is a
-								short drive from Evanston - close enough for regular
-								walk-throughs, contractor supervision and board meetings that
-								do not have to happen over video. That proximity is also why
-								our vendor relationships in Evanston are with people who show
-								up: the same roofers, masons and snow crews we use across
-								Chicago's north side.
+								In person across Chicagoland. Remote management across the
+								Midwest. A real person always answers the phone. Emails and
+								issues are resolved within 24-48 hours. Vendor relationships
+								in Evanston are with people who show up: roofers, masons and
+								snow crews we use across Chicago&apos;s north side.
 							</p>
 						</div>
 

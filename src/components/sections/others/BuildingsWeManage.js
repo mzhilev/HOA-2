@@ -79,23 +79,17 @@ const BuildingsWeManage = () => {
 								<i className="tji-home"></i> Our Portfolio
 							</span>
 							<h2 className="sec-title title-anim">
-								Buildings We <span>Manage.</span>
+								Buildings we manage.
 							</h2>
-							<p
-								className="desc wow fadeInUp"
-								data-wow-delay=".4s"
-								style={{ marginTop: 10 }}
-							>
-								Condominium associations and communities across Chicago,
-								Rosemont and Schiller Park - managed by our{" "}
-								<Link href="/condo-management-chicago">
-									condo management
-								</Link>{" "}
+							<p className="desc" style={{ marginTop: 10 }}>
+								From 3 to 150 units, across Chicago, Rosemont and Schiller
+								Park. We focus on 3 to 50 units. See{" "}
+								<Link href="/condo-management-chicago">condo management</Link>{" "}
 								and{" "}
 								<Link href="/association-management-chicago">
 									association management
-								</Link>{" "}
-								teams.
+								</Link>
+								.
 							</p>
 						</div>
 					</div>

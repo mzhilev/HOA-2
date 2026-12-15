@@ -1,4 +1,6 @@
-import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
+import { BOOK_CTA, BOOK_URL, PHONE_DISPLAY, PHONE_TEL } from "@/libs/siteCopy";
+import Image from "next/image";
+import Link from "next/link";
 
 const Cta = () => {
 	return (
@@ -8,24 +10,31 @@ const Cta = () => {
 					<div className="col-12">
 						<div className="cta-area">
 							<div className="cta-content">
-								<h2 className="title title-anim">
-									Share your issues &amp; questions. Leave with a path to the
-									“Promised Land.”
+								<h2 className="title">
+									Tell us the problem. Leave with a plan.
 								</h2>
-								<div className="cta-btn wow fadeInUp" data-wow-delay=".6s">
-									<ButtonPrimary
-										text={"Book a Free 30-min Call"}
-										url={"/book"}
-										className={"btn-dark"}
-									/>
+								<p>
+									Free 30-minute call. No obligation. Or call{" "}
+									<Link href={PHONE_TEL}>{PHONE_DISPLAY}</Link>.
+								</p>
+								<div className="cta-btn">
+									<Link className="tj-primary-btn" href={BOOK_URL}>
+										<span className="btn-text">
+											<span>{BOOK_CTA}</span>
+										</span>
+										<span className="btn-icon">
+											<i className="tji-arrow-right-long"></i>
+										</span>
+									</Link>
 								</div>
 							</div>
 							<div className="cta-img">
-								<img
+								<Image
 									src="/images/cta/hoa-chicago.webp"
-									alt="Chicago skyline - HOA.Help home base in Illinois"
+									alt="Chicago skyline, home base for HOA.Help"
 									width={1314}
 									height={676}
+									sizes="(max-width: 767px) 100vw, 600px"
 								/>
 							</div>
 						</div>

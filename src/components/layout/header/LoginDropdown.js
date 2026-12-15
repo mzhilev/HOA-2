@@ -10,16 +10,6 @@ const loginItems = [
 		href: "https://app.hoa.help/web/login?redirect=/my/hoa",
 	},
 	{
-		title: "Managers",
-		desc: "HOA.help operator desk",
-		href: "https://app.hoa.help/web/login?redirect=/odoo",
-	},
-	{
-		title: "Sales Reps",
-		desc: "Prospects and pipeline",
-		href: "https://app.hoa.help/web/login?redirect=/odoo/crm",
-	},
-	{
 		title: "Current residents (Buildium)",
 		desc: "Until your association moves to HOA.Help",
 		href: "https://www.managebuilding.com/Resident/portal/login",

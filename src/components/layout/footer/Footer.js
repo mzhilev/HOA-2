@@ -1,5 +1,13 @@
-import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 import FooterGroups from "@/components/layout/footer/FooterGroups";
+import {
+	ADDRESS_TODO,
+	BOOK_CTA,
+	BOOK_URL,
+	LICENSE_LINE,
+	OFFICE_ADDRESS,
+	RESPONSE_PROMISE,
+} from "@/libs/siteCopy";
+import Image from "next/image";
 import Link from "next/link";
 
 const groups = [
@@ -25,22 +33,20 @@ const groups = [
 	{
 		title: "Areas",
 		links: [
-			{ label: "Chicago", href: "/condo-management-chicago" },
-			{ label: "Evanston", href: "/hoa-management-evanston" },
-			{ label: "Skokie", href: "/hoa-management-skokie" },
-			{ label: "Schaumburg", href: "/hoa-management-schaumburg" },
-			{
-				label: "Arlington Heights",
-				href: "/hoa-management-arlington-heights",
-			},
-			{ label: "Palatine", href: "/hoa-management-palatine" },
+			{ label: "Chicagoland", href: "/areas/chicagoland" },
+			{ label: "Milwaukee", href: "/areas/milwaukee" },
+			{ label: "Detroit", href: "/areas/detroit" },
+			{ label: "Grand Rapids", href: "/areas/grand-rapids" },
+			{ label: "Quad Cities", href: "/areas/quad-cities" },
+			{ label: "St. Louis", href: "/areas/st-louis" },
+			{ label: "All areas we serve", href: "/areas" },
 		],
 	},
 	{
 		title: "Company",
 		links: [
 			{ label: "About HOA.Help", href: "/about" },
-			{ label: "How it works", href: "/#how" },
+			{ label: "How it works", href: "/how-it-works" },
 			{ label: "Pricing", href: "/#pricing" },
 			{ label: "HOA Management Cost in Chicago", href: "/hoa-management-cost-chicago" },
 			{ label: "HOA Management Guide", href: "/hoa-management-guide-chicago" },
@@ -64,15 +70,21 @@ const Footer = () => {
 							<div className="footer-widget wow fadeInUp" data-wow-delay=".1s">
 								<div className="footer-logo">
 									<Link href="/">
-										<img src="/images/logos/hoa-help-logo.png" alt="HOA.Help" width={1530} height={871} />
+										<Image
+											src="/images/logos/hoa-help-logo.webp"
+											alt="HOA.Help"
+											width={560}
+											height={294}
+											sizes="140px"
+										/>
 									</Link>
 								</div>
 								<div className="footer-text">
 									<p>
-										Simple, responsive management for self-managed HOAs and
-										condo associations. Always available. Forever financially
-										secure.
+										Plain-English management for Illinois condo and HOA boards.
+										Predictable, not special.
 									</p>
+									<p className="footer-license">{LICENSE_LINE}</p>
 								</div>
 								<ul className="footer-nap">
 									<li>
@@ -80,7 +92,8 @@ const Footer = () => {
 											<i className="tji-location"></i>
 										</span>
 										<span>
-											10700 W Higgins Rd, Suite 270, Rosemont, IL 60018
+											{OFFICE_ADDRESS}
+											<span className="sb-todo">{ADDRESS_TODO}</span>
 										</span>
 									</li>
 									<li>
@@ -99,7 +112,7 @@ const Footer = () => {
 										<span className="icon">
 											<i className="tji-clock"></i>
 										</span>
-										<span>24/7 live support - a real person answers</span>
+										<span>{RESPONSE_PROMISE}</span>
 									</li>
 								</ul>
 								<div className="footer-review">
@@ -109,13 +122,6 @@ const Footer = () => {
 										rel="noopener noreferrer"
 										className="footer-review-link"
 									>
-										<span className="stars">
-											<i className="tji-star"></i>
-											<i className="tji-star"></i>
-											<i className="tji-star"></i>
-											<i className="tji-star"></i>
-											<i className="tji-star"></i>
-										</span>
 										Leave a Google review
 									</Link>
 									<Link
@@ -147,14 +153,18 @@ const Footer = () => {
 						<div className="col-12">
 							<div className="footer-cta-strip wow fadeInUp" data-wow-delay=".3s">
 								<div className="footer-cta-copy">
-									<h3 className="title">Talk to a real person, 24/7.</h3>
-									<p>No forms, no call centers - call, text or book a free 30-min call.</p>
+									<h3 className="title">Tell us the problem. Leave with a plan.</h3>
+									<p>{RESPONSE_PROMISE}</p>
 								</div>
 								<div className="footer-cta-actions">
-									<ButtonPrimary
-										text={"Book a Free Call"}
-										url={"/book"}
-									/>
+									<Link className="tj-primary-btn" href={BOOK_URL}>
+										<span className="btn-text">
+											<span>{BOOK_CTA}</span>
+										</span>
+										<span className="btn-icon">
+											<i className="tji-arrow-right-long"></i>
+										</span>
+									</Link>
 									<Link href="tel:+18477730026" className="footer-cta-phone">
 										<i className="tji-phone-2"></i> (847) 773-0026
 									</Link>
@@ -170,6 +180,20 @@ const Footer = () => {
 					<div className="row">
 						<div className="col-12">
 							<div className="copyright-content-area">
+								<p className="footer-areas-line">
+									Areas we serve:{" "}
+									<Link href="/areas/chicagoland">Chicagoland</Link>
+									{" · "}
+									<Link href="/areas/milwaukee">Milwaukee</Link>
+									{" · "}
+									<Link href="/areas/detroit">Detroit</Link>
+									{" · "}
+									<Link href="/areas/grand-rapids">Grand Rapids</Link>
+									{" · "}
+									<Link href="/areas/quad-cities">Quad Cities</Link>
+									{" · "}
+									<Link href="/areas/st-louis">St. Louis</Link>
+								</p>
 								<div className="copyright-text">
 									<p>
 										&copy; {new Date().getFullYear()} MKZ Management LLC,
@@ -191,12 +215,6 @@ const Footer = () => {
 						</div>
 					</div>
 				</div>
-			</div>
-			<div className="bg-shape-1">
-				<img src="/images/shape/pattern-2.svg" alt="" width={370} height={590} aria-hidden="true" />
-			</div>
-			<div className="bg-shape-2">
-				<img src="/images/shape/pattern-3.svg" alt="" width={370} height={590} aria-hidden="true" />
 			</div>
 		</footer>
 	);

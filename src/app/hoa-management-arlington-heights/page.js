@@ -13,14 +13,14 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 export const metadata = {
 	title: "HOA & Condo Management in Arlington Heights",
 	description:
-		"HOA and condo association management in Arlington Heights, IL - collections, financials, reserve planning and 24/7 live support. Free 30-min call.",
+		"HOA and condo management in Arlington Heights. In person across Chicagoland. Free 30-minute HOA review.",
 	alternates: {
 		canonical: "/hoa-management-arlington-heights",
 	},
 	openGraph: {
 		title: "HOA & Condo Management in Arlington Heights | HOA.Help",
 		description:
-			"HOA and condo association management in Arlington Heights, IL - collections, financials, reserve planning and 24/7 live support. Free 30-min call.",
+			"HOA and condo management in Arlington Heights. In person across Chicagoland. Free 30-minute HOA review.",
 		url: "https://www.hoa.help/hoa-management-arlington-heights",
 		images: [
 			{
@@ -54,7 +54,7 @@ const arlingtonheightsFaqs = [
 
 	{
 		title: "Do you work with small downtown associations?",
-		desc: "Yes - small commuter buildings near the Metra are a strong fit for our Basic Financials tier, with common-area upkeep and parking handled consistently.",
+		desc: "Yes. Small commuter buildings near the Metra fit the monthly management plan, with common-area upkeep and parking handled consistently.",
 		initActive: false,
 	},
 
@@ -66,7 +66,7 @@ const arlingtonheightsFaqs = [
 
 	{
 		title: "Which Arlington Heights properties do you serve?",
-		desc: "Condo and HOA associations downtown, around Dunton and Dryden, and along the Palatine Road corridor - on-site from our Rosemont office.",
+		desc: "Condo and HOA associations downtown, around Dunton and Dryden, and along the Palatine Road corridor. In person across Chicagoland.",
 		initActive: false,
 	},];
 
